@@ -1,0 +1,17 @@
+{
+  "name": "SIDNIX",
+  "short_name": "SIDNIX",
+  "description": "Websites, online stores, and digital products by SIDNIX.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF8EF",
+  "theme_color": "#FBF8EF",
+  "icons": [
+    {
+      "src": "/app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

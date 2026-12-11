@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#FBF8EF"/>
+  <path d="M805 0h395v630H805z" fill="#111418"/>
+  <path d="M88 165 142 134l54 31v62l-54 31-54-31v-62Z" fill="none" stroke="#556B2F" stroke-width="12"/>
+  <path d="M118 180h67v18h-45v15h40v17h-40v20h-22v-70Z" fill="#111418"/>
+  <text x="226" y="215" fill="#111418" font-family="Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="12">SIDNIX</text>
+  <text x="88" y="356" fill="#111418" font-family="Arial,sans-serif" font-size="64" font-weight="700">WE BUILD DIGITAL</text>
+  <text x="88" y="436" fill="#556B2F" font-family="Arial,sans-serif" font-size="64" font-weight="700">EXPERIENCES.</text>
+  <text x="90" y="500" fill="#5C5F55" font-family="Arial,sans-serif" font-size="25">Websites · E-commerce · Digital products</text>
+  <path d="M890 176h138v278H890z" fill="#556B2F"/>
+  <path d="M1028 176h98v278h-98z" fill="#3E5122"/>
+  <path d="M805 210h85v212h-85z" fill="#6F8546"/>
+</svg>
